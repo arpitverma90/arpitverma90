@@ -1,157 +1,212 @@
-<!-- ======================== ANIMATED HEADER ======================== -->
+<!-- =========================== HEADER =========================== -->
 
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:123047,100:146C70&height=210&section=header&text=Arpit%20Verma&fontColor=F0F6FC&fontSize=56&fontAlignY=40&desc=DATA%20ENGINEERING%20%2F%20ANALYTICS%20%2F%20DATA%20SCIENCE&descSize=15&descAlignY=62&animation=fadeIn"
-    width="100%"
-    alt="Arpit Verma | Data Engineering, Analytics and Data Science"
-  />
+  <img width="100%" alt="Arpit Verma — Data Engineer"
+    src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080E1A,45:16344A,100:117D79&text=Arpit%20Verma&fontSize=60&fontColor=F0FDFA&fontAlignY=38&desc=DATA%20ENGINEERING%20%20%2F%20%20ANALYTICS%20%20%2F%20%20DATA%20SCIENCE&descSize=15&descAlignY=60&animation=fadeIn&section=header" />
 </p>
 
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=5EEAD4&background=0D1117&center=true&vCenter=true&width=760&height=58&lines=SELECT+%2A+FROM+my_data_journey%3B;Trace+the+records.+Reconcile+the+totals.;Build+the+pipeline.+Explain+the+numbers.;Test+the+baseline.+Measure+the+errors."
-    width="100%"
-    alt="Trace the records. Reconcile the totals. Build the pipeline. Explain the numbers. Test the baseline. Measure the errors."
-  />
+  <img width="100%" alt="I build data pipelines, investigate mismatches, and turn records into reports."
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1100&color=5EEAD4&background=0D1523&center=true&vCenter=true&width=900&height=66&lines=%24+whoami+%E2%86%92+Data+Engineer+at+Bluecopa;%24+inspect+%E2%86%92+Which+records+explain+the+gap%3F;%24+build+%E2%86%92+From+raw+tables+to+Power+BI;%24+learn+%E2%86%92+Python%2C+cloud+and+data+science" />
 </p>
-
-<h3 align="center">Data Engineer at Bluecopa · India</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/arpit-verma-96510524b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:vermaarp2361@gmail.com"><img src="https://img.shields.io/badge/Email-Arpit-146C70?style=flat-square&logo=gmail&logoColor=white" alt="Email Arpit" /></a>
-  <a href="https://github.com/arpitverma90?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-252D38?style=flat-square&logo=github&logoColor=white" alt="Browse my repositories" /></a>
+  <a href="#about"><img alt="About Arpit" src="https://img.shields.io/badge/About-142B39?style=for-the-badge" /></a>
+  <a href="#projects"><img alt="Explore projects" src="https://img.shields.io/badge/Projects-164443?style=for-the-badge" /></a>
+  <a href="#sql-puzzle"><img alt="Try the SQL puzzle" src="https://img.shields.io/badge/SQL_Puzzle-302943?style=for-the-badge" /></a>
+  <a href="#activity"><img alt="View GitHub activity" src="https://img.shields.io/badge/Activity-16364C?style=for-the-badge" /></a>
+  <a href="#connect"><img alt="Contact Arpit" src="https://img.shields.io/badge/Connect-164443?style=for-the-badge" /></a>
 </p>
+
+<a id="about"></a>
+
+## 👨‍💻 Meet the engineer
+
+<img align="right" width="30%" alt="Animated character writing code at a desk"
+  src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" />
+
+I’m **Arpit Verma**, a **Data Engineer at Bluecopa** in India. A question I enjoy answering is deceptively simple: *the export finished successfully, so why does the dashboard show a different total?*
+
+- **At work** · I use SQL to reconcile records, validate exports, and investigate how data moves through ETL pipelines and triggers.
+- **In my portfolio** · I build dashboards that let someone move from a headline KPI to the categories, branches, or records behind it.
+- **Currently learning** · Python, Pandas, and cloud data engineering with GCP and Azure.
+- **Off screen** · You’ll usually find me cycling, running, or reading.
+
+<br clear="right" />
 
 ---
 
-## 👋 Behind the queries
+## 🗺️ How I follow a number
 
-I’m Arpit. At **Bluecopa**, I work on SQL reconciliation, data exports, ETL triggers, and pipeline configuration. One question connects a lot of my work: **when two totals disagree, which records explain the difference?**
+Say a retail dashboard shows a sudden drop in profit. Before explaining the trend, I want to know whether the underlying records arrived correctly. Here’s how I approach it.
 
-That curiosity carries into my projects. In Excel and Power BI, I build dashboards that let someone follow a number back to its source. In data science, I’m interested in what a simple baseline can teach me before I try a more complex model.
+```mermaid
+flowchart TD
+    A["Source transactions"] --> B["Clean types and confirm row grain"]
+    B --> C["Compare source and export"]
+    C --> D{"Do keys and totals match?"}
+    D -->|No| E["Inspect missing IDs and amount differences"]
+    E --> B
+    D -->|Yes| F["Build the reporting table"]
+    F --> G["Power BI: margin by category"]
+    F --> H["Python: explore unusual records"]
 
-Away from the keyboard, I enjoy **cycling, running, and reading**.
+    classDef source fill:#132638,stroke:#7DD3FC,color:#E7F5FF
+    classDef check fill:#182F33,stroke:#5EEAD4,color:#E6FFFA
+    classDef issue fill:#30233C,stroke:#C4B5FD,color:#F5F0FF
+    class A,B,F source
+    class C,D,G,H check
+    class E issue
+```
 
-## 🔀 Follow the data
+<a id="projects"></a>
 
-| Track | A question I work on | Tools I reach for |
-| :--- | :--- | :--- |
-| **Data Engineering** | Did every expected record reach the export, and do the totals reconcile? | SQL, PostgreSQL, ETL/ELT |
-| **Data Analytics** | Which categories contribute the most profit, and does the answer change by year? | Power BI, DAX, Excel, Power Query |
-| **Data Science** | How well does a simple rule perform on records it has never seen? | Python, Pandas, Excel, classification metrics |
+## 📂 Project explorer
 
-## 🧰 My toolkit
-
-<p>
-  <img src="https://img.shields.io/badge/SQL-132B3A?style=for-the-badge&logo=postgresql&logoColor=7DD3FC" alt="SQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-132B3A?style=for-the-badge&logo=postgresql&logoColor=7DD3FC" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Power_BI-302A17?style=for-the-badge&logo=powerbi&logoColor=FACC15" alt="Power BI" />
-  <img src="https://img.shields.io/badge/DAX-302A17?style=for-the-badge" alt="DAX" />
-  <img src="https://img.shields.io/badge/Excel-12332E?style=for-the-badge" alt="Excel" />
-  <img src="https://img.shields.io/badge/Power_Query-12332E?style=for-the-badge" alt="Power Query" />
-  <img src="https://img.shields.io/badge/Python-18243A?style=for-the-badge&logo=python&logoColor=93C5FD" alt="Python" />
-  <img src="https://img.shields.io/badge/Pandas-292039?style=for-the-badge&logo=pandas&logoColor=D8B4FE" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Git-30211E?style=for-the-badge&logo=git&logoColor=FB923C" alt="Git" />
-</p>
-
-## 📂 Project notebook
+Open a case to see the question, the method, and what to look for in the result.
 
 <details open>
-<summary><strong>📊 Dynamic Retail Dashboard · Excel and Power Query</strong></summary>
+<summary><strong>📊 Analytics · Dynamic Retail Dashboard</strong></summary>
 
-**Question:** Which product categories bring in revenue, and which ones actually deliver profit?
+### Which categories sell the most, and which keep the most profit?
 
-I built an Excel dashboard that brings sales, profit, order volume, and margin into one view. Power Query prepares the data for refresh. Pivot charts let the reader explore yearly trends, compare countries, and inspect the top and bottom subcategories.
+I built an Excel dashboard that tracks **sales, profit, quantity, orders, and profit margin**. Power Query prepares the data for refresh, and pivot charts let the reader move between country, category, and year.
 
-**Try this:** Start with the highest-selling category, then compare its profit margin with the others. The two rankings answer different business questions.
+| Dashboard view | What to investigate |
+| --- | --- |
+| Sales and profit by category | Does the sales leader also deliver the most profit? |
+| Top and bottom subcategories | Which products deserve a closer margin review? |
+| Yearly sales trend | Does a category’s performance hold across years? |
 
-[Explore the Dynamic Retail Dashboard →](https://github.com/arpitverma90/Dynamic-Retail-Dashboard)
+**Try it:** Pick one year, identify the sales leader, and then compare its margin with the other categories.
 
-</details>
-
-<details>
-<summary><strong>🏭 Novatech Global Industries · Manufacturing data engineering</strong></summary>
-
-**Question:** How do you structure manufacturing data so that different departments can report on the same business?
-
-I’m developing a portfolio project for a fictional manufacturer. It spans **10 schemas and 112 tables**. My focus is on how the tables relate, how synthetic records fit the model, and how to validate the data before using it in Power BI.
-
-**Stack:** PostgreSQL · SQL · Python · Pandas · Power BI
+[Open the Dynamic Retail Dashboard repository →](https://github.com/arpitverma90/Dynamic-Retail-Dashboard)
 
 </details>
 
 <details>
-<summary><strong>🎓 Placement Dashboard · Power BI and DAX</strong></summary>
+<summary><strong>🏭 Engineering · Novatech Manufacturing Analytics</strong></summary>
 
-**Question:** Which branches have the highest placement rates, and how are salary packages distributed?
+### How do you connect reporting across a manufacturing business?
 
-I built a Power BI report with placement percentage, company-wise hiring, salary bands, and branch-level drilldowns. Looking at the package distribution alongside the highest offer gives a clearer picture of student outcomes.
+I’m building a portfolio project for a fictional manufacturer with **10 schemas and 112 tables**. The engineering challenge is deciding what one row represents in each table and which relationships are safe to use in a report.
 
-**Stack:** Power BI · DAX · Interactive reporting
+For example, joining one order to several order lines can repeat an order-level amount. A grand total can look plausible even when the join has multiplied it. That’s the kind of issue I want my validation checks to catch.
+
+**Working stack:** PostgreSQL · SQL · Python · Pandas · Power BI
 
 </details>
 
 <details>
-<summary><strong>🧪 Classification baseline · An Excel experiment</strong></summary>
+<summary><strong>🎓 Business Intelligence · Placement Dashboard</strong></summary>
 
-**Question:** How much predictive information does a single feature carry in a sample dataset?
+### What does the highest salary package leave out?
 
-I used the last letter of a name to predict a recorded dataset label. I estimated letter frequencies on a stratified training split, then evaluated the rule on held-out rows using **precision, recall, F1, and accuracy**. The project explores the limits of a simple classifier and how its errors vary across classes.
+My Power BI placement dashboard brings together **placement rate, branch, degree, company hiring, and salary bands**. A reader can drill into a branch and compare its highest offer with the distribution of offers across students.
 
-**Stack:** Excel · Pivot tables · Lookup formulas · Model evaluation
+**A question to try:** If one branch has the highest package, does it also have the highest percentage of students placed?
+
+**Working stack:** Power BI · DAX · Slicers · Drilldowns
 
 </details>
 
-## 🔎 A query from my workbench
+<details>
+<summary><strong>🧪 Data Science · Classification Baseline in Excel</strong></summary>
 
-A simplified version of a reconciliation check I use: compare source and export totals at the same level, and keep IDs that appear on only one side.
+### What can one feature tell us, and where does it fail?
 
-~~~sql
-WITH source_totals AS (
-    SELECT order_id, SUM(amount) AS total
-    FROM source_orders
-    GROUP BY order_id
-),
-export_totals AS (
-    SELECT order_id, SUM(amount) AS total
-    FROM exported_orders
-    GROUP BY order_id
-)
+I built a simple classification experiment using the last letter of a name and the recorded labels in a sample dataset. I used a **stratified 70/30 split**, estimated letter frequencies on the training set, and evaluated the resulting rule on held-out rows.
+
+**What I examined:** accuracy, precision, recall, and F1. Breaking errors down by class made it easier to see patterns that an overall accuracy score could hide. The experiment concerns patterns in the sample, with limited value for identifying individuals.
+
+**Working stack:** Excel · Pivot tables · Lookup formulas · Classification metrics
+
+</details>
+
+<a id="sql-puzzle"></a>
+
+## 🕵️ Can you spot the reconciliation bug?
+
+A source system and its export both report **₹1,000**. The row counts match, too. Would you sign off? Here’s a small example you can check by eye.
+
+| Order ID | Source amount | Export amount |
+| :--- | ---: | ---: |
+| A101 | ₹400 | ₹400 |
+| A102 | ₹350 | ₹250 |
+| A103 | ₹250 | ₹350 |
+| **Total** | **₹1,000** | **₹1,000** |
+
+<details>
+<summary><strong>🔍 Reveal the finding and the PostgreSQL check</strong></summary>
+
+The export understates **A102 by ₹100** and overstates **A103 by ₹100**. Those errors cancel out in the grand total. Checking each order reveals both.
+
+This query assumes one row per order in each input and a non-null order ID. A full outer join also catches an order that exists on only one side.
+
+```sql
 SELECT
     COALESCE(s.order_id, e.order_id) AS order_id,
-    s.total AS source_total,
-    e.total AS export_total,
-    CASE
-        WHEN s.order_id IS NULL THEN 'Only in export'
-        WHEN e.order_id IS NULL THEN 'Missing from export'
-        ELSE 'Amount mismatch'
-    END AS finding
-FROM source_totals AS s
-FULL OUTER JOIN export_totals AS e USING (order_id)
+    s.amount AS source_amount,
+    e.amount AS export_amount,
+    e.amount - s.amount AS difference
+FROM source_orders AS s
+FULL OUTER JOIN exported_orders AS e
+    ON e.order_id = s.order_id
 WHERE s.order_id IS NULL
    OR e.order_id IS NULL
-   OR s.total IS DISTINCT FROM e.total;
-~~~
+   OR s.amount IS DISTINCT FROM e.amount
+ORDER BY order_id;
+```
 
-## 🌱 What I’m learning
+| Order ID | Source | Export | Difference |
+| :--- | ---: | ---: | ---: |
+| A102 | 350 | 250 | -100 |
+| A103 | 250 | 350 | +100 |
 
-- **Python and Pandas** — turning repeatable data checks into reusable functions.
-- **GCP and Azure** — learning how ingestion, storage, and scheduled transformations fit together.
-- **Data science** — comparing baselines, choosing evaluation metrics, and investigating the rows a model gets wrong.
+</details>
 
----
+## 🧰 Tools at my desk
+
+| Area | Toolkit | How I use it |
+| --- | --- | --- |
+| **Data engineering** | SQL · PostgreSQL | Reconciliation, joins, window functions, and export validation |
+| **Business intelligence** | Power BI · DAX | KPI definitions, filter context, drilldowns, and report design |
+| **Data preparation** | Excel · Power Query | Repeatable transformations, pivot analysis, and refreshable reports |
+| **Programming** | Python · Pandas | Exploring datasets and practicing reusable validation checks |
+| **Cloud learning** | GCP · Azure | Studying ingestion, storage, and scheduled transformations |
+
+<a id="activity"></a>
+
+## 📈 GitHub activity
 
 <p align="center">
-  <strong>Working on a pipeline, dashboard, or SQL puzzle?</strong><br />
-  <a href="https://www.linkedin.com/in/arpit-verma-96510524b/">Let’s talk data on LinkedIn ↗</a>
+  <a href="https://github.com/arpitverma90?tab=overview">
+    <img width="100%"
+      src="https://github-readme-activity-graph.vercel.app/graph?username=arpitverma90&bg_color=0D1523&color=A7C5D8&line=5EEAD4&point=C4B5FD&area=true&area_color=17615F&hide_border=true&custom_title=Arpit%27s%20Contribution%20Activity"
+      alt="Line chart of Arpit Verma's recent GitHub contribution activity. Open the chart to view his GitHub overview." />
+  </a>
 </p>
 
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:146C70,55:123047,100:0D1117&height=85&section=footer"
-    width="100%"
-    alt=""
-  />
+  <a href="https://github.com/arpitverma90?tab=repositories">Browse my repositories →</a>
+</p>
+
+<a id="connect"></a>
+
+## 🤝 Connect with me
+
+If you’re working on a pipeline, debugging a reconciliation issue, or building a dashboard, I’d enjoy hearing what you’re trying to solve.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/arpit-verma-96510524b/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect_with_Arpit-0A66C2?style=for-the-badge" alt="Connect with Arpit on LinkedIn" />
+  </a>
+  <a href="mailto:vermaarp2361@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Say_hello-163C3A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Arpit Verma" />
+  </a>
+</p>
+
+<p align="center">
+  <img width="100%" alt=""
+    src="https://capsule-render.vercel.app/api?type=waving&height=95&section=footer&color=0:080E1A,45:16344A,100:117D79" />
 </p>
